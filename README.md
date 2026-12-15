@@ -43,6 +43,9 @@ Designed a secure RESTful voting platform with end-to-end encryption and real-ti
 ### 03. Deepfake Detection System `Computer Vision`
 Designed and trained CNN-based deepfake detection models achieving 86% accuracy, featuring custom augmentation pipelines and complete model optimization workflows.
 
+### 04. SANKET - Landslide Early Warning System `Applied ML & Full-Stack`
+Built and deployed an early-warning platform monitoring 105 landslide hotspots across 21 Indian districts using live weather and terrain data, combining a gradient-boosted risk model (0.88 ROC-AUC on unseen 2017–2024 events), pretrained road-blockage image segmentation, and offline field reporting with FastAPI, React, and Supabase.
+
 ---
 
 ## 🚀 Local Development Setup

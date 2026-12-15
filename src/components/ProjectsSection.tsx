@@ -70,6 +70,25 @@ const PROJECTS: Project[] = [
     imgRight: "/deepfake.jpg",
     link: "https://github.com/eshaan-eshaan",
     imageFit: "fill"
+  },
+  {
+    num: "04",
+    name: "SANKET - Landslide Early Warning System",
+    category: "Applied ML & Full-Stack",
+    date: "December 2026",
+    techStack: "Python, FastAPI, React, Supabase, Gradient Boosting, Image Segmentation",
+    description: [
+      "Built an early-warning web platform monitoring 105 landslide hotspots across 21 Indian districts using live weather and terrain data.",
+      "Trained a gradient-boosted landslide confidence model on 948 recorded events (2007–2016) and tested strictly on unseen 2017–2024 events, achieving 0.88 ROC-AUC vs 0.85 for rainfall thresholds alone.",
+      "Created a live risk dashboard classifying districts as Normal, Watch, Warning, or Danger, paired with pretrained image segmentation to estimate road blockage from field photos.",
+      "Enabled offline-capable field reporting with photo and GPS capture, backed by FastAPI, React, and Supabase role-based sign-in with admin approval."
+    ],
+    imgLeftTop: "/sanket.jpg",
+    imgLeftBottom: "/sanket.jpg",
+    imgRight: "/sanket.jpg",
+    link: "https://sanket-2-two.vercel.app/",
+    hasLiveLink: true,
+    imageFit: "fill"
   }
 ];
 
