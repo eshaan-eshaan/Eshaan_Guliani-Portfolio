@@ -112,6 +112,6 @@ To set up the contact database:
 ## 📬 Contact & Connect
 
 *   **Email:** [eshaan1311@gmail.com](mailto:eshaan1311@gmail.com)
-*   **LinkedIn:** [Eshaan Guliani](https://www.linkedin.com/in/eshaan-guliani-b14489344)
+*   **LinkedIn:** [Eshaan Guliani](https://www.linkedin.com/in/eshaan-guliani)
 *   **Google Site:** [Eshaan Portfolio](https://sites.google.com/view/eshaanguliani/home?authuser=0)
 *   **GitHub:** [@eshaan-eshaan](https://github.com/eshaan-eshaan)

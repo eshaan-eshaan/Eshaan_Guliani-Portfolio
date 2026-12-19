@@ -161,7 +161,7 @@ export const ContactSection: React.FC = () => {
                       className="bg-gray-100 text-gray-900 hover:bg-gray-200" 
                     />
                     <SocialBtn 
-                      href="https://www.linkedin.com/in/eshaan-guliani-b14489344" 
+                      href="https://www.linkedin.com/in/eshaan-guliani" 
                       icon={<Linkedin size={16} />} 
                       className="bg-blue-100 text-blue-600 hover:bg-blue-200" 
                     />
