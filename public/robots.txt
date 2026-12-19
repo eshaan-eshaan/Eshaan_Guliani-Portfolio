@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eshaan-guliani-portfolio-briu.vercel.app/sitemap.xml

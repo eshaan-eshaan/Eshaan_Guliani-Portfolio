@@ -17,15 +17,18 @@ const SERVICES = [
 
 interface SocialBtnProps {
   href: string;
+  label: string;
   icon: React.ReactNode;
   className: string;
 }
 
-const SocialBtn: React.FC<SocialBtnProps> = ({ href, icon, className }) => (
+const SocialBtn: React.FC<SocialBtnProps> = ({ href, label, icon, className }) => (
   <a
     href={href}
     target="_blank"
-    rel="noopener noreferrer"
+    rel="me noopener noreferrer"
+    aria-label={label}
+    title={label}
     className={`w-8 h-8 rounded-xl flex items-center justify-center hover:opacity-80 transition-opacity ${className}`}
   >
     {icon}
@@ -151,17 +154,20 @@ export const ContactSection: React.FC = () => {
                   {/* Social Buttons */}
                   <div className="flex items-center gap-1.5 flex-shrink-0">
                     <SocialBtn 
-                      href="https://sites.google.com/view/eshaanguliani/home?authuser=0" 
+                      href="https://sites.google.com/view/eshaanguliani/home" 
+                      label="Eshaan Guliani Google Site"
                       icon={<Globe size={16} />} 
                       className="bg-purple-100 text-purple-600 hover:bg-purple-200" 
                     />
                     <SocialBtn 
                       href="https://github.com/eshaan-eshaan" 
+                      label="Eshaan Guliani on GitHub"
                       icon={<Github size={16} />} 
                       className="bg-gray-100 text-gray-900 hover:bg-gray-200" 
                     />
                     <SocialBtn 
                       href="https://www.linkedin.com/in/eshaan-guliani" 
+                      label="Eshaan Guliani on LinkedIn"
                       icon={<Linkedin size={16} />} 
                       className="bg-blue-100 text-blue-600 hover:bg-blue-200" 
                     />
